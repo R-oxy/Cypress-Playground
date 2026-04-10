@@ -1,0 +1,17 @@
+{
+  "name": "cypress-playground",
+  "version": "1.0.0",
+  "description": "Cypress learning portfolio showcasing core concepts",
+  "comment": "Concept 1 - Installation & Configuration",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:smoke": "cypress run --env grepTags=@smoke",
+    "cy:run:api": "cypress run --env grepTags=@api",
+    "cy:run:e2e": "cypress run --env grepTags=@e2e"
+  },
+  "devDependencies": {
+    "@cypress/grep": "^3.1.0",
+    "cypress": "^15.13.0"
+  }
+}

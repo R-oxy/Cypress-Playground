@@ -1,0 +1,13 @@
+{
+  "valid": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "zip": "10001"
+  },
+  "invalid": {
+    "firstName": "",
+    "lastName": "",
+    "zip": ""
+  }
+}
+
